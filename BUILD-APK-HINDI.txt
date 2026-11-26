@@ -1,0 +1,17 @@
+PROCAM 18 ULTRA - APK BANANE KA TARIKA
+
+Is ZIP mein Android app ka source project aur automatic APK build workflow hai.
+
+APK banane ke liye:
+1. ZIP ko extract karein.
+2. GitHub par naya repository banayein.
+3. Extract kiye gaye folder ke andar ka poora content repository mein upload karein.
+4. GitHub repository mein Actions tab kholein.
+5. "Build ProCam 18 Ultra APK" workflow select karein.
+6. "Run workflow" dabayein aur build complete hone dein.
+7. Successful run ke Artifacts section se "ProCam18Ultra-debug-apk" download karein.
+8. ZIP extract karke app-debug.apk ko OPPO phone par install karein.
+
+NOTE: Is environment mein Android SDK/Gradle build tools available nahi hain, isliye APK yahan compile nahi ki gayi hai. Workflow GitHub ke hosted runner par APK build karega.
+
+Phone par install karte waqt Android agar permission maange to sirf apni samajh se app install permission allow karein. APK debug-signed hogi; Play Store release ke liye alag release signing chahiye.
